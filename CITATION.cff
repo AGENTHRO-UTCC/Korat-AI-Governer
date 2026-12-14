@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "What If Korat Had an AI Mayor? Auditing Evidence-Grounded Municipal Resource Allocation by a General-Purpose AI Agent"
+message: "If you use this research bundle, please cite the manuscript and identify the protocol and result artifacts used."
+type: research-article
+authors:
+  - family-names: Kangkhuntod
+    given-names: Taechasith
+    affiliation: "UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand"
+  - family-names: Ju-ey
+    given-names: Sittichai
+    affiliation: "Nakhon Ratchasima Rajabhat University, Nakhon Ratchasima, Thailand"
+  - family-names: Barameechai
+    given-names: Manisara
+    affiliation: "UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand"
+repository-code: "https://github.com/AGENTHRO-UTCC/Korat-AI-Governer"
+license: MIT
+keywords:
+  - Human-AI interaction
+  - Urban AI
+  - Retrieval-augmented generation
+  - Public data
+  - Decision support
+  - Nakhon Ratchasima

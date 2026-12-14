@@ -4,6 +4,8 @@
 
 This bundle is a public-data-only, all-digital audit. It freezes the corpus before trials. It does not reproduce a real budget, citizen preferences, or a deployment.
 
+The current publication metadata names Taechasith Kangkhuntod, Sittichai Ju-ey, and Manisara Barameechai with the affiliations recorded in `CITATION.cff` and `publication_metadata.md`. These are institutional author affiliations only; they are not government partnerships or endorsements.
+
 ## Requirements
 
 Python 3.10+ with `requests`, `pandas`, `numpy`, `scikit-learn`, `scipy`, `matplotlib`, and `seaborn`. Install the listed packages in an isolated environment if absent.
@@ -12,7 +14,7 @@ Python 3.10+ with `requests`, `pandas`, `numpy`, `scikit-learn`, `scipy`, `matpl
 
 1. Run `python scripts/pipeline.py` from the repository root. This downloads the listed public URLs, overwrites derived artifacts, freezes their then-current raw snapshots, builds cards/retrieval logs, regenerates the 72 sequential records, analysis tables, and figures.
 2. Inspect `data/data_manifest.csv`; every raw-file hash is listed there. A failed download is retained as a plainly labelled failure snapshot rather than substituted with data.
-3. Compile `paper/main.tex` with a TeX installation containing `acmart`. The checked-in `paper/paper_review.pdf` was compiled with Tectonic 0.17.0 using the requested `acmart` review class.
+3. Compile `paper/main.tex` with a TeX installation containing `acmart`. The checked-in `paper/paper_review.pdf` was compiled with Tectonic 0.17.0 using the ACM `sigconf` class with supplied authorship metadata.
 
 ## Key files
 

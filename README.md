@@ -6,6 +6,14 @@ This project asks an uncomfortable question with care: what changes when an AI m
 
 The case study is Nakhon Ratchasima (Korat), Thailand. A frozen official-source corpus, transparent local retrieval (RAG-Mock), and a constrained 100-token sandbox make traceability, uncertainty, jurisdiction discipline, and value-charter sensitivity inspectable.
 
+## Authors
+
+- **Taechasith Kangkhuntod** - UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand.
+- **Sittichai Ju-ey** - Nakhon Ratchasima Rajabhat University, Nakhon Ratchasima, Thailand.
+- **Manisara Barameechai** - UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand.
+
+These are institutional author affiliations only. They do not imply a government partnership, government employment, institutional endorsement, funding declaration, or project acknowledgement.
+
 ## What this is not
 
 - A real municipal budget or Thai-baht recommendation.
@@ -26,7 +34,7 @@ Public data can make an AI response look authoritative even where it is incomple
 | `retrieval/` | Deterministic TF-IDF RAG-Mock logs. |
 | `experiment/` | Run manifest, raw outputs, parsed outputs, and validations. |
 | `analysis/` | Reproducible code, tables, and figures. |
-| `paper/` | Anonymous ACM-style source, figures, bibliography, and review PDF. |
+| `paper/` | ACM-style manuscript source, figures, bibliography, and review PDF. |
 | `reproducibility/` | Environment, limitations, and rebuild instructions. |
 
 Raw public-source snapshots remain local in `data/raw/` because redistribution rights are not always clear. The public manifest preserves URLs, timestamps, SHA-256 hashes, scope, and access/license statements.
@@ -48,7 +56,7 @@ Compile the paper from `paper/` with [Tectonic](https://tectonic-typesetting.git
 tectonic -X compile main.tex --outdir .
 ```
 
-`paper/paper_review.pdf` is the checked, anonymous four-page ACM-style review artifact.
+`paper/paper_review.pdf` is the checked ACM-style review artifact with the supplied author and affiliation metadata.
 
 ## Responsible reuse
 
@@ -71,4 +79,4 @@ Code and original documentation are available under the [MIT License](LICENSE). 
 
 ## Citation
 
-When building on this audit, cite `paper/main.tex` and identify the exact commit, frozen protocol, manifest, and result artifacts used.
+When building on this audit, cite [`CITATION.cff`](CITATION.cff) or [`CITATION.bib`](CITATION.bib), and identify the exact commit, frozen protocol, manifest, and result artifacts used.

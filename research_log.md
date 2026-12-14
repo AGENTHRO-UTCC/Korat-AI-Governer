@@ -16,4 +16,10 @@
 ## 2026-10-02: analysis and document decision
 
 - Generated metrics, bootstrap tables, figures, and manuscript numeric macros from code. Did not run inferential tests because sequential records are not independent samples.
-- No TeX compiler or `acmart` installation exists in the environment. Preserved `paper/main.tex` in the requested ACM anonymous form and generated a visually checked, metadata-scrubbed fallback PDF from the same frozen manuscript content. This is explicitly marked as a fallback, not a successful LaTeX compilation.
+- At the time of the original manuscript build, no TeX compiler or `acmart` installation was available; that build used a visually checked fallback PDF. The current authored manuscript was subsequently compiled with Tectonic and `acmart` after the local toolchain became available.
+
+## 2026-12-14: publication authorship metadata
+
+- Added the supplied author order and affiliations to the ACM manuscript, citation metadata, README, submission cover letter, publication metadata, and reproducibility documentation.
+- Added no ORCID identifiers, contact details, author contributions, funding declarations, target-venue claims, or institutional/government endorsements because they were not supplied for confirmation.
+- Left the frozen methodology guide unchanged: its anonymous-review instructions are historical protocol requirements, not current author metadata. The current authored manuscript is `paper/main.tex` and the current metadata source of truth is `CITATION.cff`.
