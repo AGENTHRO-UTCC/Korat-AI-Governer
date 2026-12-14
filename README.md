@@ -6,6 +6,10 @@ This project asks an uncomfortable question with care: what changes when an AI m
 
 The case study is Nakhon Ratchasima (Korat), Thailand. A frozen official-source corpus, transparent local retrieval (RAG-Mock), and a constrained 100-token sandbox make traceability, uncertainty, jurisdiction discipline, and value-charter sensitivity inspectable.
 
+## Abstract
+
+This repository contains a reproducible computational audit of evidence-grounded municipal resource allocation by a general-purpose AI agent. Using Nakhon Ratchasima (Korat), Thailand as a case study, the project freezes public official sources before running a controlled decision experiment. A transparent local retrieval system, RAG-Mock, supplies jurisdiction-labelled evidence cards under fixed retrieval settings. The agent allocates 100 fictional, dimensionless tokens across eight policy domains under three evidence conditions: closed book, retrieval, and retrieval with a fail-closed epistemic contract. Eight scenarios and three legitimate value charters produce 72 sequential decision records. Deterministic analysis evaluates constraint compliance, citation validity, factual traceability, unsupported specific claims, uncertainty disclosure, municipality/province discipline, allocation distance, and charter sensitivity. The audit is designed to test whether local evidence improves provenance and uncertainty handling, not whether an allocation is politically or normatively correct. Results show that retrieval can make factual claims more traceable and that explicit epistemic rules can increase uncertainty disclosure, while identical evidence still supports materially different allocations under different value priorities. “AI Mayor” is a research probe: the study proposes no real municipal budget, simulates no residents, evaluates no politician, and conducts no human-subject research.
+
 ## Authors
 
 - **Taechasith Kangkhuntod** - UTCC Agenthropology Initiative, Faculty of Engineering, University of the Thai Chamber of Commerce, Bangkok, Thailand.
